@@ -2,7 +2,7 @@
 
 Evaluating frontier AI and preparing Austria and Europe for transformative AI.
 
-- Senior Advisor, Technical AI Research & Evaluation at [Accelerate Europe](https://accelerate-europe.org)
+- Research & Strategy Lead at [Accelerate Europe](https://accelerate-europe.org)
 - Co-initiator of [Transformative KI Österreich](https://transformative-ki.at)
 - Research Advisor at [Apart Research](https://apartresearch.com/), previously Co-Director and Director of Research (2024-2026)
 
