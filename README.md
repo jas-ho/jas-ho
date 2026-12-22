@@ -1,6 +1,6 @@
 ### Jason Hoelscher-Obermaier
 
-Evaluating frontier AI and preparing Austria and Europe for transformative AI.
+Evaluating frontier AI and preparing Europe and Austria for transformative AI.
 
 - Research & Strategy Lead at [Accelerate Europe](https://accelerate-europe.org)
 - Co-initiator of [Transformative KI Österreich](https://transformative-ki.at)
