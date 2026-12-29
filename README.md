@@ -11,7 +11,7 @@ Most recent work: manipulation evaluations for the EU AI Office.
 **Featured**
 
 - [co-edit](https://github.com/jas-ho/co-edit): write documents together with an AI agent, with comments and tracked changes in place
-- [jason-agent-skills](https://github.com/jas-ho/jason-agent-skills): skills for Claude Code and Codex, such as picking up old work or having one model review the other
+- [jason-agent-skills](https://github.com/jas-ho/jason-agent-skills): skills for AI agents, such as picking up old work or having a second model review it
 - [redact-pdf](https://github.com/jas-ho/redact-pdf): turn a PDF into Markdown with personal data replaced by placeholders
 - [deck-lint](https://github.com/jas-ho/deck-lint): find layout problems in slide PDFs
 - [reader](https://github.com/jas-ho/reader): static reading-list companion with progress, recall and quizzes
